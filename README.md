@@ -20,26 +20,15 @@
 ```python
 class ThomasJacob:
     def __init__(self):
-        self.name        = "Thomas Jacob"
-        self.location    = "Kerala, India"
-        self.degree      = "B.Tech in Computer Science & Engineering"
-        self.college     = "College of Engineering Kidangoor"
-        self.graduation  = 2026
-        self.email       = "thomasjacobtj2003@gmail.com"
-
-        self.stack = [
-            "Python", "Django", "REST APIs",
-            "OpenCV", "MediaPipe", "TensorFlow Lite",
-            "CNN Models", "SQLite", "HTML", "CSS", "Git"
+        self.role = "AI/ML Engineer (aspiring)"
+        self.location = "Kerala, India"
+        self.education = [
+            "PG Course in AI, C-DAC (ongoing)",
+            "B.Tech in CSE, College of Engineering Kidangoor (2026)",
         ]
-
-        self.currentlyLearning = [
-            "ReactJS",
-            "Advanced Machine Learning",
-            "Cloud Deployment"
-        ]
-
-        self.funFact = (
+        self.focus = ["Computer Vision", "Deep Learning", "Model Optimization"]
+        self.languages = ["English (Fluent)", "Malayalam (Native)"]
+        self.fun_fact = (
             "I built an AI that understands gestures "
             "before understanding coffee orders ☕"
         )
@@ -47,9 +36,7 @@ class ThomasJacob:
     def motto(self):
         return "Build things that think. 🤖"
 
-me = ThomasJacob()
-print(me.motto())
-```
+print(ThomasJacob().motto())
 
 <br clear="right"/>
 
